@@ -55,6 +55,12 @@ Developed an interactive dashboard featuring:
 - Transportation cost breakdowns
 - Interactive warehouse and market filters
 
+## Power BI Dashboard
+
+The interactive Power BI dashboard visualizes shipment distribution, transportation costs, and warehouse-level performance across the supply chain network.
+
+![Supply Chain Analytics Dashboard](images/SC%20optimization%20dashboard%20project%202.png)
+
 ## Key Results
 
 | Performance Metric | Result |
