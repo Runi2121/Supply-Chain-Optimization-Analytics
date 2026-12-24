@@ -1,7 +1,5 @@
 # Supply-Chain-Optimization-Analytics
 
-# Supply Chain Optimization Analytics
-
 ## Project Overview
 
 An end-to-end supply chain analytics project integrating Python, PostgreSQL, and Power BI to optimize transportation costs, evaluate warehouse utilization, and analyze distribution performance.
